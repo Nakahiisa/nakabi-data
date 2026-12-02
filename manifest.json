@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2026-12-01.2",
+  "dataDate": "2026-12-01",
+  "generatedAt": "2026-12-01T12:25:01.723Z",
+  "counts": {
+    "weapons": 81,
+    "armors": 99,
+    "ammo": 74,
+    "gasmasks": 7,
+    "headsets": 5,
+    "chestrigs": 19
+  },
+  "sources": [
+    {
+      "id": "releve",
+      "name": "Relevé manuel (classeur Excel)",
+      "file": "NakABI_Data.xlsx",
+      "sheets": [
+        {
+          "dataset": "armes",
+          "sheet": "Armes",
+          "date": "2026-12-01"
+        },
+        {
+          "dataset": "armures",
+          "sheet": "Armures",
+          "date": "2026-12-01"
+        },
+        {
+          "dataset": "munitions",
+          "sheet": "Munitions",
+          "date": "2026-12-01"
+        },
+        {
+          "dataset": "masques",
+          "sheet": "Masques",
+          "date": "2026-12-01"
+        },
+        {
+          "dataset": "masquesgaz",
+          "sheet": "Masques à gaz",
+          "date": "2026-12-01"
+        },
+        {
+          "dataset": "casques",
+          "sheet": "Casques audio",
+          "date": "2026-12-01"
+        },
+        {
+          "dataset": "rigs",
+          "sheet": "Chest rigs non blindés",
+          "date": "2026-12-01"
+        }
+      ],
+      "updatedAt": "2026-12-01"
+    }
+  ],
+  "overrides": [
+    {
+      "kind": "alias",
+      "dataset": "armes",
+      "from": "ZC 807",
+      "to": "CZ 807"
+    },
+    {
+      "kind": "armors",
+      "name": "DK5 Universal Bulletproof Mask",
+      "values": {
+        "compat": [
+          "F70 Tactical",
+          "IND Tactical",
+          "IND200",
+          "KSS Tactical",
+          "KSS2 Tactical",
+          "03 Heavy Tactical",
+          "RSP Heavy Tactical",
+          "IND50 Heavy Tactical"
+        ]
+      }
+    },
+    {
+      "kind": "armors",
+      "name": "SH Universal Bulletproof Mask",
+      "values": {
+        "compat": [
+          "SH50 Military"
+        ]
+      }
+    },
+    {
+      "kind": "armors",
+      "name": "DK6 Security Ballistic Mask",
+      "values": {
+        "compat": [
+          "F70 Tactical",
+          "IND Tactical",
+          "IND200",
+          "KSS Tactical",
+          "KSS2 Tactical",
+          "03 Heavy Tactical",
+          "RSP Heavy Tactical",
+          "IND50 Heavy Tactical"
+        ]
+      }
+    },
+    {
+      "kind": "armors",
+      "name": "SH60 Mask",
+      "values": {
+        "compat": [
+          "SH40 Military",
+          "SH60 Military"
+        ]
+      }
+    },
+    {
+      "kind": "armors",
+      "name": "DK8 Military Bulletproof Mask",
+      "values": {
+        "compat": [
+          "KSS Tactical",
+          "KSS2 Tactical",
+          "03 Heavy Tactical",
+          "RSP Heavy Tactical",
+          "IND50 Heavy Tactical"
+        ]
+      }
+    },
+    {
+      "kind": "armors",
+      "name": "DK7 Premium Bulletproof Mask",
+      "values": {
+        "compat": [
+          "AS200 Heavy Tactical"
+        ]
+      }
+    },
+    {
+      "kind": "armors",
+      "name": "AN95 Military",
+      "values": {
+        "compat": [
+          "AN95 Heavy Blast"
+        ]
+      }
+    },
+    {
+      "kind": "armors",
+      "name": "SH Matzka Mask",
+      "values": {
+        "compat": [
+          "SH Matzka 2"
+        ]
+      }
+    },
+    {
+      "kind": "armors",
+      "name": "SH65 Military Mask A",
+      "values": {
+        "compat": [
+          "SH65 Military"
+        ]
+      }
+    },
+    {
+      "kind": "armors",
+      "name": "SH65 Military Mask B",
+      "values": {
+        "compat": [
+          "SH65 Military"
+        ]
+      }
+    },
+    {
+      "kind": "armors",
+      "name": "6BNT Blast Mask",
+      "values": {
+        "compat": [
+          "6BNT"
+        ]
+      }
+    },
+    {
+      "kind": "armors",
+      "name": "RST Special Forces Mask",
+      "values": {
+        "compat": [
+          "RST Special Forces"
+        ]
+      }
+    }
+  ],
+  "files": {
+    "weapons": {
+      "path": "weapons.json",
+      "count": 81,
+      "bytes": 20466,
+      "sha256": "839a567585feb087399403169c18098fd187dbdeed0baf5b498f548880745041"
+    },
+    "armors": {
+      "path": "armors.json",
+      "count": 99,
+      "bytes": 21680,
+      "sha256": "f9376f479af0176b19aa03ac3ad26a2bc8f2d943d1cefc5508fff5fe6fa41bce"
+    },
+    "ammo": {
+      "path": "ammo.json",
+      "count": 74,
+      "bytes": 17497,
+      "sha256": "4d10504c3f37993dff7340187d0be0fea45f79983fe33f0e5cef3c3219a8cdcb"
+    },
+    "gasmasks": {
+      "path": "gasmasks.json",
+      "count": 7,
+      "bytes": 818,
+      "sha256": "5fc8c6090e347498cc16aa59e601c09f71f0e6928f3785cca367507c6c270994"
+    },
+    "headsets": {
+      "path": "headsets.json",
+      "count": 5,
+      "bytes": 560,
+      "sha256": "5227dfbb433dea86d76c203195374793dbe1ec4fc549908ce52994d8f50c8dc2"
+    },
+    "chestrigs": {
+      "path": "chestrigs.json",
+      "count": 19,
+      "bytes": 1480,
+      "sha256": "b6e80ffb4da1a2fb60880ed1d95dcf70104b1d3ab1b8d2a190039b617bdea1ff"
+    }
+  }
+}

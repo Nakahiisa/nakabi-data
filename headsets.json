@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Com1 Tactical Headset",
+    "wt": 0.4,
+    "soundPickup": "Bad",
+    "noise": "Bad"
+  },
+  {
+    "name": "M32 Tactical Headset",
+    "wt": 0.6,
+    "soundPickup": "Medium",
+    "noise": "Bad"
+  },
+  {
+    "name": "Z038 Tactical Headset",
+    "wt": 0.65,
+    "soundPickup": "Medium",
+    "noise": "Medium"
+  },
+  {
+    "name": "Commander A Tactical Headset",
+    "wt": 0.7,
+    "soundPickup": "Medium",
+    "noise": "Strong"
+  },
+  {
+    "name": "GS2 Tactical Headset",
+    "wt": 0.8,
+    "soundPickup": "Strong",
+    "noise": "Medium"
+  }
+]

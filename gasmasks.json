@@ -1,0 +1,51 @@
+[
+  {
+    "name": "SH-3 Gas Mask",
+    "wt": 0.5,
+    "dur": 30,
+    "poison": "Bad",
+    "flash": null
+  },
+  {
+    "name": "RAL20 Field Gas Mask",
+    "wt": 0.6,
+    "dur": 35,
+    "poison": "Bad",
+    "flash": "Bad"
+  },
+  {
+    "name": "RAL Full Gas Mask",
+    "wt": 0.5,
+    "dur": 45,
+    "poison": "Medium",
+    "flash": null
+  },
+  {
+    "name": "RAL10 Universal Gas Mask",
+    "wt": 0.4,
+    "dur": 35,
+    "poison": "Bad",
+    "flash": "Medium"
+  },
+  {
+    "name": "SH-4 Gas Mask",
+    "wt": 0.5,
+    "dur": 45,
+    "poison": "Medium",
+    "flash": "Strong"
+  },
+  {
+    "name": "RAL Goggle Gas Mask",
+    "wt": 0.7,
+    "dur": 55,
+    "poison": "Strong",
+    "flash": "Medium"
+  },
+  {
+    "name": "RAL40 Premium Gas Mask",
+    "wt": 0.8,
+    "dur": 60,
+    "poison": "Strong",
+    "flash": "Strong"
+  }
+]
