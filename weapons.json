@@ -1375,5 +1375,41 @@
     "hip": 66,
     "range": 61,
     "mvel": 890
+  },
+  {
+    "name": "EVOLYS",
+    "type": "LMG",
+    "tag": "5.56×45",
+    "pw": 5,
+    "rpm": 758,
+    "rh": 40,
+    "rv": 60,
+    "wt": 6.01,
+    "fm": "SF",
+    "erg": 76,
+    "stab": 49,
+    "acc": 77,
+    "hip": 68,
+    "range": 48,
+    "mvel": 875,
+    "season": 8
+  },
+  {
+    "name": "M1887 Short-Barreled Shotgun",
+    "type": "PST",
+    "tag": "12×70",
+    "pw": 5,
+    "rpm": 60,
+    "rh": 60,
+    "rv": 62,
+    "wt": 2.58,
+    "fm": "S",
+    "erg": 65,
+    "stab": 88,
+    "acc": 16,
+    "hip": 2,
+    "range": 15,
+    "mvel": 350,
+    "season": 8
   }
 ]

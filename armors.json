@@ -1275,5 +1275,69 @@
     "compat": [
       "RST Special Forces"
     ]
+  },
+  {
+    "name": "IMTV Samurai Full Protection Leg Armor",
+    "type": "L",
+    "coverage": "J",
+    "tag": "Jambes",
+    "cls": 3,
+    "dur": 20,
+    "wt": 2.5,
+    "erg": 3,
+    "spd": 3,
+    "mat": "AR",
+    "compat": [
+      "IMTV Samurai Full Protection"
+    ],
+    "season": 8
+  },
+  {
+    "name": "Defender M4 Heavy Armored Rig Leg Armor",
+    "type": "L",
+    "coverage": "J",
+    "tag": "Jambes",
+    "cls": 3,
+    "dur": 20,
+    "wt": 2.5,
+    "erg": 3,
+    "spd": 3,
+    "mat": "AR",
+    "compat": [
+      "Defender M4 Heavy Armored Rig"
+    ],
+    "season": 8
+  },
+  {
+    "name": "6B45 Heavy Bulletproof Leg Armor",
+    "type": "L",
+    "coverage": "J",
+    "tag": "Jambes",
+    "cls": 4,
+    "dur": 25,
+    "wt": 2.5,
+    "erg": 4,
+    "spd": 5,
+    "mat": "AR",
+    "compat": [
+      "6B45 Heavy"
+    ],
+    "season": 8
+  },
+  {
+    "name": "KN Bulletproof Leg Armor",
+    "type": "L",
+    "coverage": "J",
+    "tag": "Jambes",
+    "cls": 4,
+    "dur": 25,
+    "wt": 2.5,
+    "erg": 3,
+    "spd": 3,
+    "mat": "AR",
+    "compat": [
+      "KN Composite"
+    ],
+    "season": 8
   }
 ]

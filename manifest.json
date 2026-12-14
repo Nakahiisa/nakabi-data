@@ -1,13 +1,14 @@
 {
   "schemaVersion": 1,
-  "datasetVersion": "2026-12-01.2",
-  "dataDate": "2026-12-01",
-  "generatedAt": "2026-12-01T12:25:01.723Z",
+  "seq": 1,
+  "datasetVersion": "2026-12-08.12",
+  "dataDate": "2026-12-08",
+  "generatedAt": "2026-12-08T15:57:54.346Z",
   "counts": {
-    "weapons": 81,
-    "armors": 99,
+    "weapons": 83,
+    "armors": 103,
     "ammo": 74,
-    "gasmasks": 7,
+    "gasmasks": 8,
     "headsets": 5,
     "chestrigs": 19
   },
@@ -20,48 +21,56 @@
         {
           "dataset": "armes",
           "sheet": "Armes",
-          "date": "2026-12-01"
+          "date": "2026-12-08"
         },
         {
           "dataset": "armures",
           "sheet": "Armures",
-          "date": "2026-12-01"
+          "date": "2026-12-08"
         },
         {
           "dataset": "munitions",
           "sheet": "Munitions",
-          "date": "2026-12-01"
+          "date": "2026-12-08"
         },
         {
           "dataset": "masques",
           "sheet": "Masques",
-          "date": "2026-12-01"
+          "date": "2026-12-08"
         },
         {
           "dataset": "masquesgaz",
           "sheet": "Masques à gaz",
-          "date": "2026-12-01"
+          "date": "2026-12-08"
         },
         {
           "dataset": "casques",
           "sheet": "Casques audio",
-          "date": "2026-12-01"
+          "date": "2026-12-08"
         },
         {
           "dataset": "rigs",
           "sheet": "Chest rigs non blindés",
-          "date": "2026-12-01"
+          "date": "2026-12-08"
         }
       ],
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     }
   ],
   "overrides": [
     {
-      "kind": "alias",
-      "dataset": "armes",
-      "from": "ZC 807",
-      "to": "CZ 807"
+      "kind": "weapons",
+      "name": "EVOLYS",
+      "values": {
+        "season": 8
+      }
+    },
+    {
+      "kind": "weapons",
+      "name": "M1887 Short-Barreled Shotgun",
+      "values": {
+        "season": 8
+      }
     },
     {
       "kind": "armors",
@@ -189,20 +198,60 @@
           "RST Special Forces"
         ]
       }
+    },
+    {
+      "kind": "armors",
+      "name": "IMTV Samurai Full Protection Leg Armor",
+      "values": {
+        "compat": [
+          "IMTV Samurai Full Protection"
+        ],
+        "season": 8
+      }
+    },
+    {
+      "kind": "armors",
+      "name": "Defender M4 Heavy Armored Rig Leg Armor",
+      "values": {
+        "compat": [
+          "Defender M4 Heavy Armored Rig"
+        ],
+        "season": 8
+      }
+    },
+    {
+      "kind": "armors",
+      "name": "6B45 Heavy Bulletproof Leg Armor",
+      "values": {
+        "compat": [
+          "6B45 Heavy"
+        ],
+        "season": 8
+      }
+    },
+    {
+      "kind": "armors",
+      "name": "KN Bulletproof Leg Armor",
+      "values": {
+        "compat": [
+          "KN Composite"
+        ],
+        "season": 8
+      }
     }
   ],
   "files": {
     "weapons": {
       "path": "weapons.json",
-      "count": 81,
-      "bytes": 20466,
-      "sha256": "839a567585feb087399403169c18098fd187dbdeed0baf5b498f548880745041"
+      "count": 83,
+      "bytes": 21029,
+      "sha256": "d322607464a9f2432aa040735b52f2a68bdade80de9d5e29032eb3c18abdcdcb"
     },
     "armors": {
       "path": "armors.json",
-      "count": 99,
-      "bytes": 21680,
-      "sha256": "f9376f479af0176b19aa03ac3ad26a2bc8f2d943d1cefc5508fff5fe6fa41bce"
+      "count": 103,
+      "bytes": 22776,
+      "sha256": "1538e9ec09d10320861c9659e6dc4fb49bf75cdcbb78298b68860fbe909f2681"
     },
     "ammo": {
       "path": "ammo.json",
@@ -212,9 +261,9 @@
     },
     "gasmasks": {
       "path": "gasmasks.json",
-      "count": 7,
-      "bytes": 818,
-      "sha256": "5fc8c6090e347498cc16aa59e601c09f71f0e6928f3785cca367507c6c270994"
+      "count": 8,
+      "bytes": 1043,
+      "sha256": "630d28b63b674c5e14a128e26d6360932aaca0f2b1eedec7fd1c067b266e0d74"
     },
     "headsets": {
       "path": "headsets.json",

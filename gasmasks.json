@@ -47,5 +47,18 @@
     "dur": 60,
     "poison": "Strong",
     "flash": "Strong"
+  },
+  {
+    "name": "SW-5 Half Gas Mask",
+    "wt": 0.3,
+    "dur": null,
+    "poison": "Medium",
+    "flash": null,
+    "compatExclude": [
+      "DOD9 Blast",
+      "56K Helicopter"
+    ],
+    "half": true,
+    "season": 8
   }
 ]
